@@ -1,0 +1,7 @@
+batch,month,n,mean_income,mean_debt_ratio,mean_late_pmts,default_rate
+batch_01.csv,1,1500,48280.0,0.258,0.4,0.064
+batch_02.csv,2,1500,48491.0,0.268,0.4,0.063
+batch_03.csv,3,1500,44093.0,0.301,0.52,0.087
+batch_04.csv,4,1500,40020.0,0.355,0.66,0.131
+batch_05.csv,5,1500,36012.0,0.4,0.85,0.223
+batch_06.csv,6,1500,32489.0,0.436,1.05,0.359
