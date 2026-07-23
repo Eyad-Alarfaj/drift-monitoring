@@ -1,0 +1,7 @@
+batch,status,reasons,top_drifted_features
+batch_01,YELLOW,prediction distribution drifted,"num_credit_lines(0.05), income(0.04), prediction(0.03)"
+batch_02,YELLOW,prediction distribution drifted,"num_credit_lines(0.26), debt_ratio(0.07), prediction(0.06)"
+batch_03,RED,50% of features drifted (>= 50%) | prediction distribution drifted,"num_credit_lines(0.57), prediction(0.31), debt_ratio(0.29)"
+batch_04,RED,62% of features drifted (>= 50%) | prediction distribution drifted,"prediction(0.88), num_credit_lines(0.87), debt_ratio(0.67)"
+batch_05,RED,75% of features drifted (>= 50%) | prediction distribution drifted,"prediction(1.48), num_credit_lines(1.10), debt_ratio(0.98)"
+batch_06,RED,75% of features drifted (>= 50%) | prediction distribution drifted,"prediction(2.15), num_credit_lines(1.45), debt_ratio(1.23)"
